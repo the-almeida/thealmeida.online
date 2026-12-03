@@ -1,0 +1,5 @@
+2026-12-03T22:19:29.951636Z HTTP 429 b'{"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}'
+2026-12-03T22:20:30.664470Z HTTP 429 b'{"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}'
+2026-12-03T22:22:31.405751Z HTTP 429 b'{"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}'
+2026-12-03T22:25:32.169923Z HTTP 429 b'{"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}'
+2026-12-03T22:29:32.865500Z HTTP 429 b'{"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}'
