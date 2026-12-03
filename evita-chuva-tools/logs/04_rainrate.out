@@ -1,0 +1,2 @@
+/home/user/thealmeida.online/evita-chuva-tools/scripts/04_satellite.py:23: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  def log(s): LOG.write(f"{dt.datetime.utcnow().isoformat()}Z {s}\n"); LOG.flush()
