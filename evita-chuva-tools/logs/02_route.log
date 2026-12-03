@@ -1,0 +1,27 @@
+/home/user/thealmeida.online/evita-chuva-tools/scripts/02_route.py:81: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  route = LineString(line); route_m = transform(to_m, route)
+/home/user/thealmeida.online/evita-chuva-tools/scripts/02_route.py:84: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  pm = transform(to_m, Point(lon, lat))
+{
+ "length_km": 300.7,
+ "drive_h": 3.05,
+ "points": 62,
+ "cities": 19,
+ "fuel": 197,
+ "fuel_with_name": 162,
+ "fuel_with_brand": 153,
+ "km_by_ref": {
+  "BR-101": 204.9,
+  "BR-376": 72.5,
+  "(sem ref) Avenida Comendador Franco": 8.5,
+  "BR-282": 5.2,
+  "(sem ref) Avenida das Torres": 3.1,
+  "(sem ref) Ponte Governador Colombo Machado Salles": 1.2,
+  "(sem ref) Viaduto Colorado": 1.2,
+  "(sem ref) Rodovia Gustavo Richard": 0.9,
+  "(sem ref) Rua Conselheiro Laurindo": 0.6,
+  "(sem ref) Rua Marechal Deodoro": 0.6,
+  "(sem ref) Saída BR-101 (Norte)": 0.4,
+  "(sem ref) Rua Mariano Torres": 0.4
+ }
+}

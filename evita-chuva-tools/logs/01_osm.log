@@ -1,0 +1,8 @@
+-rw-r--r-- 1 root root 6922246 Dec  3 21:28 corridor.osm.pbf
+
+/home/user/thealmeida.online/evita-chuva-tools/work/osm:
+total 152592
+drwxr-xr-x 2 root root      4096 Dec  3 21:28 .
+drwxr-xr-x 3 root root      4096 Dec  3 21:27 ..
+-rw-r--r-- 1 root root 156238879 Dec  3 21:28 box_full.osm.pbf
+-rw-r--r-- 1 root root        21 Dec  3 21:28 source_timestamp.txt
